@@ -130,7 +130,7 @@ html, body { scroll-padding-top: 4.5rem; }
 .service-grid p, .method-grid p, .lab-grid p { margin: 0; color: var(--primary-light); font-size: .94rem; }
 
 .case-band { background: var(--accent-surface); }
-.case-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.2vw, 1.75rem); }
+.case-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2.2vw, 1.75rem); }
 .case-more { justify-self: start; }
 .case-feature {
   position: relative;
@@ -269,8 +269,11 @@ html, body { scroll-padding-top: 4.5rem; }
   .case-list, .case-feature { grid-template-columns: 1fr; }
 }
 @media (max-width: 767.98px) {
-  html, body { scroll-padding-top: 6.25rem; }
-  .site-nav-inner { grid-template-columns: 1fr auto; }
+  html, body { scroll-padding-top: 3rem; }
+  /* Seule la ligne des liens reste collée en haut : la ligne nom + contacts défile */
+  .site-nav { top: -3.5rem; }
+  .site-nav-inner { grid-template-columns: 1fr auto; grid-template-rows: 3.5rem auto; }
+  .service-grid { grid-template-columns: 1fr; }
   .site-nav-links { grid-column: 1 / -1; justify-self: stretch; justify-content: space-between; border-top: 1px solid var(--border); }
   .site-nav a { font-size: .8rem; }
   .career-layout { grid-template-columns: 1fr; }
@@ -278,9 +281,6 @@ html, body { scroll-padding-top: 4.5rem; }
 }
 @media (max-width: 520px) {
   .lab-grid { grid-template-columns: 1fr; }
-}
-@media (max-width: 359px) {
-  .service-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html, body { scroll-behavior: auto; }
