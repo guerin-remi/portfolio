@@ -9,7 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Rémi Guerin — Chef de projet technique">
-  <meta property="og:description" content="Je pilote des projets logiciels du cadrage à la mise en service. Découvrez trois cas concrets en déploiement, publication mobile et automatisation.">
+  <meta property="og:description" content="Je pilote des projets logiciels du cadrage à la mise en service. Découvrez quatre cas concrets en agents IA, déploiement, publication mobile et automatisation.">
   <meta property="og:url" content="https://guerin-remi.github.io/portfolio/">
   <meta property="og:image" content="https://guerin-remi.github.io/portfolio/assets/apercu-portfolio.jpg">
   <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
   <!-- Icônes -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
@@ -39,21 +39,13 @@
   <header class="site-nav">
     <div class="container site-nav-inner">
       <a class="site-name" href="#accueil">Rémi Guerin</a>
-      <div class="site-contacts" role="group" aria-label="Me contacter">
-        <a href="mailto:pro.rguerin@gmail.com" aria-label="E-mail : pro.rguerin@gmail.com">
-          <i class="bi bi-envelope" aria-hidden="true"></i>
-          <span class="email-full">pro.rguerin@gmail.com</span><span class="email-short">E-mail</span>
-        </a>
-        <a href="https://www.linkedin.com/in/r%C3%A9mi-guerin/">
-          <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
-        </a>
-      </div>
       <nav class="site-nav-links" aria-label="Navigation principale">
         <a href="#services">Expertise</a>
         <a href="#projects-section">Réalisations</a>
         <a href="#projets-personnels">Le labo</a>
         <a href="#parcours">Parcours</a>
       </nav>
+      <a class="nav-cta" href="#contact">Contact</a>
     </div>
   </header>
 
@@ -66,8 +58,8 @@
           <div class="hero-accent-bar" aria-hidden="true"></div>
           <p id="about" class="hero-subtitle">Je fais le lien entre la promesse commerciale et la réalité technique. Avec les équipes métier et IT, je pilote les intégrations, la recette et l’adoption.</p>
           <div class="hero-actions">
-            <a href="assets/CV_Remi_GUERIN.pdf" download class="action action-primary">Télécharger mon CV <i class="bi bi-download" aria-hidden="true"></i></a>
-            <a href="mailto:pro.rguerin@gmail.com" class="action action-secondary">M’écrire <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+            <a href="assets/CV_Remi_GUERIN.pdf" download class="action action-primary" aria-label="Télécharger mon CV (PDF, 110 Ko)">Télécharger mon CV (PDF) <i class="bi bi-download" aria-hidden="true"></i></a>
+            <a href="#contact" class="action action-secondary">Me contacter <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
           </div>
           <dl class="hero-credentials">
             <div><dt>Parcours</dt><dd>Chef de projet, puis lead d’équipe</dd></div>
@@ -141,13 +133,22 @@
           <div class="case-feature-side">
             <p>Ce que l’agent prend en charge</p>
             <ul>
-              <li><i class="bi bi-database" aria-hidden="true"></i> Imports et reprise de données</li>
-              <li><i class="bi bi-envelope-check" aria-hidden="true"></i> DNS et délivrabilité des e-mails</li>
-              <li><i class="bi bi-shield-lock" aria-hidden="true"></i> Connexion SSO</li>
-              <li><i class="bi bi-phone" aria-hidden="true"></i> Apps mobiles et stores</li>
-              <li><i class="bi bi-palette" aria-hidden="true"></i> Pages d’accueil et CSS</li>
-              <li><i class="bi bi-plug" aria-hidden="true"></i> API et paiement en ligne</li>
-              <li><i class="bi bi-kanban" aria-hidden="true"></i> Suivi client, Jira et comptes rendus</li>
+              <li>
+                <i class="bi bi-database" aria-hidden="true"></i>
+                <div><strong>Données &amp; plateformes</strong><span>Imports, reprise de données, pages d’accueil et CSS</span></div>
+              </li>
+              <li>
+                <i class="bi bi-shield-lock" aria-hidden="true"></i>
+                <div><strong>Infra &amp; sécurité</strong><span>Connexion SSO, configuration DNS et délivrabilité e-mail</span></div>
+              </li>
+              <li>
+                <i class="bi bi-phone" aria-hidden="true"></i>
+                <div><strong>Mobile &amp; intégrations</strong><span>Publication sur les stores, API et paiement en ligne</span></div>
+              </li>
+              <li>
+                <i class="bi bi-kanban" aria-hidden="true"></i>
+                <div><strong>Pilotage client</strong><span>Fiches de suivi, tickets Jira et comptes rendus</span></div>
+              </li>
             </ul>
           </div>
         </article>
@@ -191,32 +192,34 @@
       <h2 id="methode-titre" class="section-title">Comment je travaille</h2>
       <p class="section-intro">Sur un déploiement, je clarifie dès le départ ce qui doit être prêt au lancement, qui en est responsable et comment on saura que ça fonctionne.</p>
       <ol class="method-grid">
-        <li><span aria-hidden="true">01</span><h3>Cadrage</h3><p>Le périmètre, les jalons, les responsables et les critères de recette.</p></li>
-        <li><span aria-hidden="true">02</span><h3>Intégration</h3><p>Les flux, les accès, la reprise de données et les tests d’interface.</p></li>
-        <li><span aria-hidden="true">03</span><h3>Recette</h3><p>Les scénarios métier, les anomalies à corriger et la validation avant lancement.</p></li>
-        <li><span aria-hidden="true">04</span><h3>Adoption</h3><p>La formation, la mise en service et les premiers retours des utilisateurs.</p></li>
+        <li><span aria-hidden="true">01</span><h3>Cadrage</h3><p>Périmètre, jalons, responsables et critères de recette partagés.</p></li>
+        <li><span aria-hidden="true">02</span><h3>Intégration</h3><p>Flux, accès, reprise de données et tests d’interface.</p></li>
+        <li><span aria-hidden="true">03</span><h3>Recette</h3><p>Scénarios métier, anomalies à corriger et validation avant lancement.</p></li>
+        <li><span aria-hidden="true">04</span><h3>Adoption</h3><p>Formation, mise en service et premiers retours des utilisateurs.</p></li>
       </ol>
     </section>
 
     <section id="projets-personnels" class="lab-band" aria-labelledby="labo-titre">
       <div class="container section-spacing">
         <h2 id="labo-titre" class="section-title">Le labo</h2>
-        <p class="section-intro">Deux applications que j’ai conçues à partir de besoins du quotidien. <a href="pages/projects/produit.html">Lire ma démarche produit</a></p>
+        <p class="section-intro">Deux applications conçues à partir de besoins du quotidien. <a href="pages/projects/produit.html">Lire ma démarche&nbsp;produit</a></p>
         <div class="lab-grid">
-          <article>
+          <article class="lab-card">
             <div class="lab-visual vialy-visual">
               <img src="assets/images/vialy-decouvrir.webp" width="420" height="909" loading="lazy" alt="Écran Découvrir de VIALY, avec les filtres et les balades recommandées">
               <img src="assets/images/vialy-parcours.webp" width="420" height="909" loading="lazy" alt="Sélection des balades à Paris dans VIALY">
             </div>
-            <h3><a href="pages/projects/vialy.html">VIALY <i class="bi bi-arrow-right" aria-hidden="true"></i></a></h3>
+            <h3><a href="pages/projects/vialy.html">VIALY</a></h3>
             <p>Découvrir des lieux à pied et choisir une balade selon ses envies.</p>
+            <span class="case-more" aria-hidden="true">Lire la présentation <i class="bi bi-arrow-right"></i></span>
           </article>
-          <article>
+          <article class="lab-card">
             <div class="lab-visual mypc-visual">
-              <img src="assets/images/mypc.webp" width="650" height="470" loading="lazy" alt="Accueil de MyPC, qui propose de trouver un ordinateur en six questions">
+              <img src="assets/images/mypc.webp" width="650" height="470" loading="lazy" alt="Accueil de QuelPC, qui propose de trouver un ordinateur en six questions">
             </div>
-            <h3><a href="https://guerin-remi.github.io/quelpc/">MyPC <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
-            <p>Recommander un ordinateur à partir des usages, avec un questionnaire sans jargon.</p>
+            <h3><a href="https://guerin-remi.github.io/quelpc/" target="_blank" rel="noopener noreferrer">QuelPC<span class="sr-only"> (nouvel onglet)</span></a></h3>
+            <p>Recommander un ordinateur à partir de ses usages, grâce à un questionnaire sans&nbsp;jargon.</p>
+            <span class="case-more" aria-hidden="true">Ouvrir QuelPC <i class="bi bi-arrow-up-right"></i></span>
           </article>
         </div>
       </div>
@@ -287,11 +290,24 @@
         <h2>Un poste ou un projet à me proposer&nbsp;?</h2>
         <p>Pilotage de déploiement, intégration, produit mobile ou automatisation&nbsp;: écrivez-moi, je réponds rapidement.</p>
       </div>
-      <div class="hero-actions">
-        <a class="action action-primary" href="mailto:pro.rguerin@gmail.com">M’écrire <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
-        <a class="action action-secondary" href="https://www.linkedin.com/in/r%C3%A9mi-guerin/">Me contacter sur LinkedIn</a>
+      <div class="footer-actions-col">
+        <div class="hero-actions">
+          <a class="action action-primary" href="assets/CV_Remi_GUERIN.pdf" download aria-label="Télécharger mon CV (PDF, 110 Ko)">Télécharger mon CV (PDF) <i class="bi bi-download" aria-hidden="true"></i></a>
+          <a class="action action-secondary" href="mailto:pro.rguerin@gmail.com">M’écrire <i class="bi bi-envelope" aria-hidden="true"></i></a>
+          <a class="action action-secondary" href="https://www.linkedin.com/in/r%C3%A9mi-guerin/" target="_blank" rel="noopener noreferrer">LinkedIn <i class="bi bi-arrow-up-right" aria-hidden="true"></i><span class="sr-only"> (nouvel onglet)</span></a>
+        </div>
+        <div class="footer-direct-email">
+          <span class="footer-email-text">pro.rguerin@gmail.com</span>
+          <button type="button" class="copy-email-btn" data-copy-email="pro.rguerin@gmail.com">
+            <i class="bi bi-copy" aria-hidden="true"></i>
+            <span class="copy-label">Copier l’adresse</span>
+          </button>
+          <span class="sr-only" aria-live="polite" data-copy-status></span>
+        </div>
       </div>
     </div>
   </footer>
+
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

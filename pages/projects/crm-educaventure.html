@@ -5,94 +5,125 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Un CRM sur mesure pour EducAventure — Rémi Guerin</title>
   <meta name="description" content="Pour l’association EducAventure, j’ai remplacé Pipedrive par un CRM conçu pour son métier : reprise de tout l’historique, planning des animations et e-mails automatiques.">
-  <meta name="theme-color" content="#fff7ed">
+  <meta name="theme-color" content="#fff2e9">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 
-  <!-- Fonts -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
-  <!-- Bootstrap 5 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Icônes -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
 
-  <!-- Styles -->
+  <!-- Styles partagés -->
   <link rel="stylesheet" href="../../assets/css/variables.css" />
-  <link rel="stylesheet" href="../../assets/css/project-page.css" />
   <link rel="stylesheet" href="../../assets/css/modern.css" />
+  <link rel="stylesheet" href="../../assets/css/project-page.css" />
 </head>
-<body>
-  <a class="visually-hidden-focusable skip-link bg-white p-3" href="#contenu">Aller au contenu</a>
+<body class="portfolio project-page">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-nav">
     <div class="container site-nav-inner">
       <a class="site-name" href="../../index.html#accueil">Rémi Guerin</a>
-      <div class="site-contacts" role="group" aria-label="Me contacter">
-        <a href="mailto:pro.rguerin@gmail.com" aria-label="E-mail : pro.rguerin@gmail.com">
-          <i class="bi bi-envelope" aria-hidden="true"></i>
-          <span class="email-full">pro.rguerin@gmail.com</span><span class="email-short">E-mail</span>
-        </a>
-        <a href="https://www.linkedin.com/in/r%C3%A9mi-guerin/">
-          <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
-        </a>
-      </div>
       <nav class="site-nav-links" aria-label="Navigation principale">
-        <a href="../../index.html#projects-section">Réalisations</a>
-        <a href="../../index.html#projets-personnels">Projets perso</a>
+        <a href="../../index.html#services">Expertise</a>
+        <a href="../../index.html#projects-section" aria-current="page">Réalisations</a>
+        <a href="../../index.html#projets-personnels">Le labo</a>
         <a href="../../index.html#parcours">Parcours</a>
       </nav>
+      <a class="nav-cta" href="#contact">Contact</a>
     </div>
   </header>
 
-  <main id="contenu" class="container py-5">
-    <a class="back-link" href="../../index.html#projects-section"><span aria-hidden="true">←</span> Retour au portfolio</a>
-    <header class="project-header">
-      <p class="fw-semibold mb-2">CRM · Reprise de données</p>
-      <h1 class="project-title">Un CRM sur mesure pour EducAventure</h1>
-      <p class="project-lead mb-0">L’association suivait ses clients dans Pipedrive et dans un classeur Excel. Je l’ai remplacé par un CRM conçu pour son métier&nbsp;: vendre, planifier et animer des activités.</p>
-    </header>
-
-    <div class="row g-4">
-      <div class="col-lg-8">
-        <figure class="project-visual">
-          <img src="../../assets/images/crm-educaventure.svg" width="620" height="340" alt="Pipedrive et un classeur Excel repris dans un CRM sur mesure, qui alimente le planning, les e-mails automatiques et le tableau de bord">
-          <figcaption>Schéma simplifié du projet.</figcaption>
-        </figure>
-        <section class="content-card">
-          <h2 class="content-title">Reprendre tout l’historique</h2>
-          <p>J’ai repris environ 23&nbsp;800 organisations, 95&nbsp;000 contacts et 20&nbsp;800 affaires. Après la migration, chaque table a été comparée à la source&nbsp;: plus de 186&nbsp;000 lignes contrôlées. Les anciennes affaires sont archivées sans rien perdre, et la restauration d’une sauvegarde a été testée avant la mise en service.</p>
-        </section>
-        <section class="content-card">
-          <h2 class="content-title">Coller au métier de l’association</h2>
-          <p>Le CRM intègre le catalogue des animations, les formules choisies dans chaque affaire, un planning sur quatre semaines et l’affectation des animateurs. La fiche d’une organisation calcule le trajet depuis Aix-en-Provence (distance, temps, péages). Le tableau de bord suit le chiffre d’affaires par période, typologie et origine.</p>
-        </section>
-        <section class="content-card">
-          <h2 class="content-title">Automatiser les échanges avec les clients</h2>
-          <p>Les e-mails de confirmation et de satisfaction partent du domaine de l’association, authentifié pour la délivrabilité. Ils joignent la fiche de mission en PDF et un lien vers le questionnaire. Un envoi de test permet de vérifier chaque modèle, et un même e-mail ne peut pas partir deux fois.</p>
-        </section>
-        <section class="content-card">
-          <h2 class="content-title">Livrer en lots successifs</h2>
-          <p>Les demandes de l’équipe sont regroupées en lots, chacun mis en ligne après une sauvegarde de la base. Les retours sont souvent intégrés le jour même, comme l’import d’une base partenaire de 3&nbsp;600 lignes avec la correspondance des typologies validée par l’association.</p>
-        </section>
+  <main id="contenu">
+    <section class="project-hero" aria-labelledby="projet-titre">
+      <div class="container">
+        <a class="back-link" href="../../index.html#projects-section"><i class="bi bi-arrow-left" aria-hidden="true"></i> Retour aux réalisations</a>
+        <header class="project-header">
+          <h1 id="projet-titre" class="project-title">Un CRM sur mesure pour EducAventure</h1>
+          <p class="project-lead">J’ai réuni le suivi client de Pipedrive et d’un classeur Excel dans un CRM conçu pour l’association. Il centralise les affaires, le planning des animations et les e-mails automatiques.</p>
+          <p class="project-proof"><strong>186&nbsp;000+</strong> lignes reprises et contrôlées lors de la migration.</p>
+        </header>
       </div>
-      <aside class="col-lg-4" aria-labelledby="reperes">
-        <div class="sidebar-card">
-          <h2 id="reperes" class="sidebar-title">Repères</h2>
-          <dl>
-            <dt>Rôle</dt>
-            <dd>Cadrage, conception et livraison, de la reprise des données à la mise en service</dd>
-            <dt>Outils</dt>
-            <dd>TypeScript, Cloudflare Workers, PostgreSQL, Brevo et Claude Code</dd>
-            <dt>Périmètre</dt>
-            <dd>Reprise Pipedrive, planning des animations, e-mails automatiques et tableau de bord</dd>
-          </dl>
+    </section>
+
+    <div class="container project-body">
+      <div class="project-layout">
+        <div class="project-main">
+          <figure class="project-flow">
+            <figcaption>De Pipedrive au CRM EducAventure</figcaption>
+            <dl class="project-flow-steps">
+              <div><dt>Sources</dt><dd>Pipedrive et Excel</dd></div>
+              <div><dt>Migration</dt><dd>Reprise des données et comparaison avec les sources</dd></div>
+              <div><dt>Dans le CRM</dt><dd>Planning, e-mails automatiques et tableau de bord</dd></div>
+            </dl>
+          </figure>
+          <section class="content-card">
+            <h2 class="content-title">Reprendre tout l’historique</h2>
+            <p>J’ai repris environ 23&nbsp;800 organisations, 95&nbsp;000 contacts et 20&nbsp;800 affaires. Après la migration, j’ai comparé chaque table à la source.</p>
+            <p>J’ai archivé les anciennes affaires et testé la restauration d’une sauvegarde avant la mise en service.</p>
+          </section>
+          <section class="content-card">
+            <h2 class="content-title">Adapter le CRM au métier de l’association</h2>
+            <p>Le CRM intègre le catalogue des animations, les formules choisies dans chaque affaire, un planning sur quatre semaines et l’affectation des animateurs. La fiche d’une organisation calcule le trajet depuis Aix-en-Provence (distance, temps, péages). Le tableau de bord suit le chiffre d’affaires par période, typologie et origine.</p>
+          </section>
+          <section class="content-card">
+            <h2 class="content-title">Automatiser les échanges avec les clients</h2>
+            <p>Les e-mails de confirmation et de satisfaction partent du domaine de l’association, authentifié pour la délivrabilité. Ils joignent la fiche de mission en PDF et un lien vers le questionnaire. Un envoi de test permet de vérifier chaque modèle, et un même e-mail ne peut pas partir deux fois.</p>
+          </section>
+          <section class="content-card">
+            <h2 class="content-title">Livrer en lots successifs</h2>
+            <p>Les demandes de l’équipe sont regroupées en lots, chacun mis en ligne après une sauvegarde de la base. Les retours sont souvent intégrés le jour même, comme l’import d’une base partenaire de 3&nbsp;600 lignes avec la correspondance des typologies validée par l’association.</p>
+          </section>
         </div>
-      </aside>
-    </div>
-    <div class="d-flex flex-wrap gap-2 mt-4">
-      <a class="back-link mb-0" href="kit-ia.html">Lire le cas du kit d’agents IA <span aria-hidden="true">↗</span></a>
-      <a class="back-link mb-0" href="../../index.html#projets-personnels">Voir mes projets personnels <span aria-hidden="true">↗</span></a>
+
+        <aside class="project-sidebar" aria-labelledby="reperes">
+          <div class="sidebar-card">
+            <h2 id="reperes" class="sidebar-title">Repères</h2>
+            <dl>
+              <div><dt>Rôle</dt><dd>Cadrage, conception et livraison, de la reprise des données à la mise en service</dd></div>
+              <div><dt>Outils</dt><dd>TypeScript, Cloudflare Workers, PostgreSQL, Brevo et Claude Code</dd></div>
+              <div><dt>Périmètre</dt><dd>Reprise Pipedrive, planning des animations, e-mails automatiques et tableau de bord</dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+
+      <nav class="project-next" aria-label="Autres études de cas">
+        <a class="back-link" href="../../index.html#projects-section"><i class="bi bi-arrow-left" aria-hidden="true"></i> Toutes les réalisations</a>
+        <div class="project-next-links">
+          <a class="project-next-link" href="kit-ia.html">Cas kit d’agents IA <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a class="project-next-link" href="automation.html">Cas automatisation <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </nav>
     </div>
   </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h2>Un poste ou un projet à me proposer&nbsp;?</h2>
+        <p>Pilotage de déploiement, intégration, produit mobile ou automatisation&nbsp;: écrivez-moi, je réponds rapidement.</p>
+      </div>
+      <div class="footer-actions-col">
+        <div class="hero-actions">
+          <a class="action action-primary" href="../../assets/CV_Remi_GUERIN.pdf" download aria-label="Télécharger mon CV (PDF, 110 Ko)">Télécharger mon CV (PDF) <i class="bi bi-download" aria-hidden="true"></i></a>
+          <a class="action action-secondary" href="mailto:pro.rguerin@gmail.com">M’écrire <i class="bi bi-envelope" aria-hidden="true"></i></a>
+          <a class="action action-secondary" href="https://www.linkedin.com/in/r%C3%A9mi-guerin/" target="_blank" rel="noopener noreferrer">LinkedIn <i class="bi bi-arrow-up-right" aria-hidden="true"></i><span class="sr-only"> (nouvel onglet)</span></a>
+        </div>
+        <div class="footer-direct-email">
+          <span class="footer-email-text">pro.rguerin@gmail.com</span>
+          <button type="button" class="copy-email-btn" data-copy-email="pro.rguerin@gmail.com">
+            <i class="bi bi-copy" aria-hidden="true"></i>
+            <span class="copy-label">Copier l’adresse</span>
+          </button>
+          <span class="sr-only" aria-live="polite" data-copy-status></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js" defer></script>
 </body>
 </html>
